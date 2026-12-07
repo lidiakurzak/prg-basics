@@ -1,0 +1,10 @@
+mobile = {
+"OS":"Android",
+"firm":"Samsung",
+"model":"S",
+"color":"light blue",
+"year":"2026",
+"phone": 729990141
+}
+for key,value in mobile.items():
+    print(f"{key} : {value}")

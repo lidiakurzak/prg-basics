@@ -1,0 +1,12 @@
+countries = {
+"name":"Poland", "population":38000000,
+"name":"Brazil", "population":213560000,
+"name":"Japan", "population":122420000,
+"name":"Germany", "population":83640000,
+"name":"Canada", "population":40460000
+}
+
+print(f"{'COUNTRY':<15} {'POPULATION'}")
+
+for country, population in countries.items():
+    print(f"{country:<15} {population}")
